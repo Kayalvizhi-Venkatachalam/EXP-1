@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** |KAYALVIZHI V M  | **Reg. No.:** | 212225040183 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |27-10-2026 | **Batch / Section:** | |
 
 ---
 
